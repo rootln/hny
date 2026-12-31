@@ -24,12 +24,14 @@ const STORY = [
   { id: "jan", m: "Jan", title: "January", tint: "jan", line: "Starting off 2026 with a trip. Let’s recreate this one this year too.", items: [
     { src: "jan-1.jpg" }, { src: "jan-2.jpg", ar: "1/1" },
     { src: "jan-video.mp4", video: 1 }, { src: "jan-3.jpg", cap: "Smile to die for" } ] },
-  { id: "feb", m: "Feb", title: "February", tint: "feb", line: "Was a lil quiet.", quiet: 1, items: [ { src: "jan-1.jpg" } ] },
+  { id: "feb", m: "Feb", title: "February", tint: "feb", line: "Was a lil quiet.", quiet: 1, items: [ { src: "feb-1.jpg", ar: "16/9" } ] },
   { id: "mar", m: "Mar", title: "March", tint: "mar", line: "What more can I ask for on my bday? You beside me, that’s all!", items: [
     { src: "mar-1.jpg", cap: "My bday, and you" }, { src: "mar-2.jpg", cap: "Met again, I Love You", pos: "50% 38%" },
-    { src: "mar-3.jpg", cap: "Another date, just you and me this time?", pos: "50% 62%" }, { src: "mar-4.jpg", cap: "Phool wearing Phool" } ] },
+    { src: "mar-3.jpg", cap: "Another date, just you and me this time?", pos: "50% 62%" }, { src: "mar-4.jpg", cap: "Phool wearing Phool" },
+    { src: "mar-5.jpg", cap: "Will throw the red teddy behind", ar: "590/1120" } ] },
   { id: "apr", m: "Apr", title: "April", tint: "apr", line: "My favourite month, tmr janamdin.", items: [
-    { src: "apr-1.jpg", cap: "Jaan-e-Jaan, dhund ta fir rha…" }, { src: "apr-2.jpg", cap: "Sthiti k mor aadu, happy New Year, mui b karmi na message" } ] },
+    { src: "apr-1.jpg", cap: "Jaan-e-Jaan, dhund ta fir rha…" }, { src: "apr-2.jpg", cap: "Sthiti k mor aadu, happy New Year, mui b karmi na message" },
+    { src: "apr-3.jpg", small: 1 }, { src: "apr-4.jpg", cap: "Minudi k b HNY" } ] },
   { id: "bday", title: "26 April", tint: "bday", line: "Big day. Your birthday.", items: [
     { src: "bday-1.jpg", cap: "Issshhhhhhhh" }, { sub: "Kya khoob lagti ho, badi sundar dikhti ho" },
     { src: "bday-2.jpg" }, { src: "bday-3.jpg" }, { src: "bday-4.jpg" } ] },

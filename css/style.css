@@ -99,8 +99,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webki
 .pol .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#5b4a55,#cbb8a4);opacity:0;transition:opacity 2.1s ease .25s}
 .js .pol:not(.dev) .ph::after{opacity:.96;transition:none}
 .pol .cp{display:block;min-height:3.1em;padding:9px 5px 13px;font:400 clamp(1rem,.9rem + .5vw,1.28rem)/1.32 Kalam,cursive;text-align:center;text-wrap:balance}
-.quiet .pol{width:55%;margin:0 auto}
-.quiet img{filter:grayscale(1) contrast(.92) brightness(.9)}
+.quiet .pol{width:88%;margin:0 auto}
 .sub{position:relative;z-index:3;font:400 var(--t2)/1.15 Rozha,serif;text-align:center;text-wrap:balance;color:var(--gold);padding:55px 0 34px}
 .chat{display:grid;gap:13px;justify-items:start;max-width:420px;position:relative;z-index:2}
 .chat span{padding:13px 34px;border-radius:26px 26px 26px 8px;font-size:var(--t1)}
@@ -112,7 +111,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webki
   .head{align-self:start;position:sticky;top:30vh;margin:0}
   .pol{width:47%;margin-top:-31%}.pol.r{margin-left:53%}
   .pol:nth-child(2){margin-top:-38%}
-  .quiet .pol{width:50%}
+  .quiet .pol{width:84%}
   .chat{align-self:center;justify-self:center}
 }
 
